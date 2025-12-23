@@ -1,7 +1,6 @@
 const HeroSection = () => {
   return (
-    <section className="w-full lg:bg-gradient-to-r from-white via-purple-50 to-purple-600 px-8 xl:px-12 md:pt-42 pt-24 pb-16 overflow-hidden">
-
+    <section className="w-full lg:bg-gradient-to-r from-white via-purple-50 to-purple-600 px-8 xl:px-12 md:pt-12 pt-12 pb-16 overflow-hidden">
 
         <div className="flex flex-col lg:flex-row">
 
